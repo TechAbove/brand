@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A-List Brands</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+        /* Sidebar navigation */
+        nav {
+            width: 200px;
+            background-color: rgba(0, 0, 0, 0.7);
+            height: 100vh;
+            padding-top: 30px;
+            position: fixed;
+            left: 0;
+            top: 0;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            margin: 20px 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-family: Algerian, serif;
+            font-size: 20px;
+            display: block;
+            text-align: center;
+            padding: 10px;
+            transition: background 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: white;
+            color: black;
+            border-radius: 5px;
+        }
+        /* Header */
+        header {
+            background-color: gray;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            font-family: Algerian, serif;
+            font-size: 50px;
+            letter-spacing: 3px;
+            position: fixed;
+            top: 0;
+            left: 200px; /* offset for sidebar */
+            right: 0;
+            z-index: 1000;
+        }
+        /* Main content */
+        .content {
+            margin-left: 220px;
+            margin-top: 140px; /* space for header */
+            margin-bottom: 140px; /* space for footer */
+            text-align: center;
+        }
+        .content img {
+            max-width: 85%; /* wide shoe image */
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        /* Footer */
+        footer {
+            color: white;
+            background-color: green;
+            text-align: center;
+            padding: 40px 0; /* reduced footer height */
+            font-family: Algerian, serif;
+            font-size: 20px;
+            position: fixed;
+            bottom: 0;
+            width: calc(100% - 200px); /* align with sidebar */
+            margin-left: 200px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <nav>
+        <ul>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contacts.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        A-LIST BRANDS
+    </header>
+
+    <!-- Main content with shoe image -->
+    <div class="content">
+        <img src="C:/Users/User/Desktop/Austin/Home (2).png" alt="Shoe">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 All rights reserved</p>
+    </footer>
+</body>
+</html>
